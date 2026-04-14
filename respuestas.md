@@ -2,7 +2,7 @@
 
 ## 1. ¿Qué ventaja tiene usar la clase Serie en lugar de objetos genéricos (any)?
 
-Al definir la clase `Serie` con tipos específicos, TypeScript sabe exactamente qué propiedades tiene cada objeto y de qué tipo son. Esto permite detectar errores antes de ejecutar el programa. Por ejemplo, si se escribe mal el nombre de una propiedad como `serie.seasson`, el compilador avisa ahi mismo en lugar de fallar sin aviso en el navegador. Con `any`, esa protección desaparece.
+Al definir la clase `Serie` con tipos específicos, TypeScript sabe exactamente qué propiedades tiene cada objeto y de qué tipo son. Por ejemplo, si se escribe mal el nombre de una propiedad como `serie.seasson`, el compilador avisa ahi mismo en lugar de fallar sin aviso en el navegador. Con `any`, esa protección desaparece.
 
 ------------------------------------------------
 
